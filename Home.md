@@ -1,5 +1,7 @@
 # Gemini-DeepResearch-Archiver Wiki
 
+English | [日本語 (Japanese)](Home.ja)
+
 Welcome to the **Gemini-DeepResearch-Archiver** Wiki!
 
 This project provides a complete local archiving system for Google Gemini's  
