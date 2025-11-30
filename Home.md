@@ -1,6 +1,6 @@
 # Gemini-DeepResearch-Archiver Wiki
 
-English | [日本語 (Japanese)](Home.ja)
+English | [日本語 (Japanese)](Home-(日本語))
 
 Welcome to the **Gemini-DeepResearch-Archiver** Wiki!
 
