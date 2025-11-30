@@ -39,5 +39,74 @@ to help you use and extend the archiver effectively.
 
 ### 2. Install Root Certificate
 Run:
+```
+mitmproxy
+```
+Then open:
+```
+http://mitm.it
+```
+Install the certificate for your OS and browser.
 
+### 3. Start Capture
+```
+setup/start_capture.bat
+```
+This will:
+- Start mitmproxy  
+- Automatically open Google Gemini  
+- Save all traffic into `captured_data/`
+
+### 4. Generate Markdown
+```
+python dr_chat_batch_parse.py
+```
+This produces:
+- `dr_output/` (Deep Research notes)
+- `chat_output/` (Chat session notes)
+
+---
+
+## 🔧 Project Structure Overview
+```
+Gemini-DeepResearch-Archiver/
+├ addon_raw_logger.py
+├ dr_chat_batch_parse.py
+├ captured_data/
+├ dr_output/
+├ chat_output/
+├ setup/
+├ example/
+├ docs/
+├ LICENSE
+└ README.md
+```
+
+---
+
+## 💡 Advanced Topics (Coming Soon)
+
+- Full automation:
+  - Chrome/Edge extension
+  - Local control server
+  - Automatic start/stop for mitmproxy
+- Extracting chat messages
+- Exporting for RAG systems (JSON/chunks)
+- Obsidian autosync integration
+- GitHub Actions integration
+- PyPI distribution
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!  
+Please open an Issue or Pull Request if you’d like to help improve the project.
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License**.
+See the LICENSE file for details.
 
